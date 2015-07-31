@@ -1,4 +1,4 @@
-According to this issue #17 we decided to return the json result synchronously instead of a Promise. So, in a nutshell:
+According to this issue https://github.com/SeyZ/jsonapi-serializer/issues/17 we decided to return the json result synchronously instead of a Promise. So, in a nutshell:
 
 ## 1.x (before)
 
