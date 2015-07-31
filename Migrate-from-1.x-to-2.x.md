@@ -32,4 +32,6 @@ var users = new JSONAPISerializer('users', data, {
   },
   attributes: ['firstName', 'lastName']
 });
+
+// `users` here are JSON API compliant.
 ```
