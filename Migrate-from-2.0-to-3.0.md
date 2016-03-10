@@ -1,4 +1,4 @@
-# Migrate from 2.0 to 2.1
+# Migrate from 2.0 to 3.0
 
 If you suddenly have this error:  `JSONAPISerializer is not a function`, you're probably in the right place. Don't worry, the migration is simple.
 
